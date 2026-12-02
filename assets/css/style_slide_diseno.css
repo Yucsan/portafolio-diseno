@@ -1,0 +1,346 @@
+.slideObsessive1{
+	background: url(../rsc/img/04_diseno/obsessive1_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideObsessive2{
+	background: url(../rsc/img/04_diseno/obsessive2_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+
+/*myhthology*/
+.slideMythology1{
+	background: url(../rsc/img/04_diseno/mythology1_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+/*waterfeel*/
+.slideWaterfeel{
+	background: url(../rsc/img/04_diseno/waterfeel_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+
+/*banners*/
+.slideBanners1{
+	background: url(../rsc/img/04_diseno/banners1_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideBanners2{
+	background: url(../rsc/img/04_diseno/banners2_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideBanners3{
+	background: url(../rsc/img/04_diseno/banners3_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideBanners4{
+	background: url(../rsc/img/04_diseno/banners4_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideBanners5{
+	background: url(../rsc/img/04_diseno/banners5_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideBanners6{
+	background: url(../rsc/img/04_diseno/banners6_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+/*Revistas*/
+.slideRevistas1{
+	background: url(../rsc/img/06_diseno2/electro1_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideRevistas2{
+	background: url(../rsc/img/06_diseno2/electro2_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideRevistas3{
+	background: url(../rsc/img/06_diseno2/electro3_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideRevistas4{
+	background: url(../rsc/img/06_diseno2/electro4_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideRevistas5{
+	background: url(../rsc/img/06_diseno2/electro5_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+/*TOYOTA*/
+.slideToyota1{
+	background: url(../rsc/img/07_toyota/toyota1_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideToyota2{
+	background: url(../rsc/img/07_toyota/toyota2_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideToyota3{
+	background: url(../rsc/img/07_toyota/toyota3_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideToyota4{
+	background: url(../rsc/img/07_toyota/toyota4_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideToyota5{
+	background: url(../rsc/img/07_toyota/toyota5_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+
+
+
+
+
+@media screen and (max-width: 1280px){
+	.slideObsessive1{
+		background: url(../rsc/img/04_diseno/obsessive1_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideObsessive2{
+		background: url(../rsc/img/04_diseno/obsessive2_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	/*myhthology*/
+	.slideMythology1{
+		background: url(../rsc/img/04_diseno/mythology1_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	/*waterfeel*/
+	.slideWaterfeel{
+		background: url(../rsc/img/04_diseno/waterfeel_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	/*banners*/
+	.slideBanners1{
+		background: url(../rsc/img/04_diseno/banners1_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideBanners2{
+		background: url(../rsc/img/04_diseno/banners2_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideBanners3{
+		background: url(../rsc/img/04_diseno/banners3_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideBanners4{
+		background: url(../rsc/img/04_diseno/banners4_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+		.slideBanners4{
+		background: url(../rsc/img/04_diseno/banners4_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideBanners5{
+		background: url(../rsc/img/04_diseno/banners5_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideBanners6{
+		background: url(../rsc/img/04_diseno/banners6_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+
+	/*Revistas*/
+	.slideRevistas1{
+		background: url(../rsc/img/06_diseno2/electro1_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideRevistas2{
+		background: url(../rsc/img/06_diseno2/electro2_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideRevistas3{
+		background: url(../rsc/img/06_diseno2/electro3_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideRevistas4{
+		background: url(../rsc/img/06_diseno2/electro4_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideRevistas5{
+		background: url(../rsc/img/06_diseno2/electro5_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	/*TOYOTA*/
+.slideToyota1{
+	background: url(../rsc/img/07_toyota/toyota1_L_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideToyota2{
+	background: url(../rsc/img/07_toyota/toyota2_L_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideToyota3{
+	background: url(../rsc/img/07_toyota/toyota3_L_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideToyota4{
+	background: url(../rsc/img/07_toyota/toyota4_L_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideToyota5{
+	background: url(../rsc/img/07_toyota/toyota5_L_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+
+
+
+
+
+
+}	
+
+
+@media screen and (max-width: 768px){
+	.slideObsessive1{
+		background: url(../rsc/img/04_diseno/obsessive1_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideObsessive2{
+		background: url(../rsc/img/04_diseno/obsessive2_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	/*myhthology*/
+	.slideMythology1{
+		background: url(../rsc/img/04_diseno/mythology1_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	/*waterfeel*/
+	.slideWaterfeel{
+		background: url(../rsc/img/04_diseno/waterfeel_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	
+	/*banners*/
+	.slideBanners1{
+		background: url(../rsc/img/04_diseno/banners1_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideBanners2{
+		background: url(../rsc/img/04_diseno/banners2_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideBanners3{
+		background: url(../rsc/img/04_diseno/banners3_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideBanners4{
+		background: url(../rsc/img/04_diseno/banners4_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideBanners5{
+		background: url(../rsc/img/04_diseno/banners5_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideBanners6{
+		background: url(../rsc/img/04_diseno/banners6_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+
+	/*Revistas*/
+	.slideRevistas1{
+		background: url(../rsc/img/06_diseno2/electro1_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideRevistas2{
+		background: url(../rsc/img/06_diseno2/electro2_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideRevistas3{
+		background: url(../rsc/img/06_diseno2/electro3_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideRevistas4{
+		background: url(../rsc/img/06_diseno2/electro4_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideRevistas5{
+		background: url(../rsc/img/06_diseno2/electro5_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	/*TOYOTA*/
+	.slideToyota1{
+		background: url(../rsc/img/07_toyota/toyota1_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideToyota2{
+		background: url(../rsc/img/07_toyota/toyota2_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideToyota3{
+		background: url(../rsc/img/07_toyota/toyota3_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideToyota4{
+		background: url(../rsc/img/07_toyota/toyota4_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideToyota5{
+		background: url(../rsc/img/07_toyota/toyota5_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+
+
+
+
+}

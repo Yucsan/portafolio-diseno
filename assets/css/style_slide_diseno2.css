@@ -1,0 +1,177 @@
+.slideVariado1{
+	background: url(../rsc/img/08_variado1/variado1_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideVariado2{
+	background: url(../rsc/img/08_variado1/variado2_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideVariado3{
+	background: url(../rsc/img/08_variado1/variado3_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideVariado4{
+	background: url(../rsc/img/08_variado1/variado4_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideVariado5{
+	background: url(../rsc/img/08_variado1/variado5_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideVariado6{
+	background: url(../rsc/img/08_variado1/variado6_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideVariado7{
+	background: url(../rsc/img/08_variado1/variado7_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideVariado8{
+	background: url(../rsc/img/08_variado1/variado8_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideVariado9{
+	background: url(../rsc/img/08_variado1/variado9_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideVariado10{
+	background: url(../rsc/img/08_variado1/variado10_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideVariado11{
+	background: url(../rsc/img/08_variado1/variado11_XL_diseno.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+
+
+
+@media screen and (max-width: 1280px){
+	.slideVariado1{
+		background: url(../rsc/img/08_variado1/variado1_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideVariado2{
+		background: url(../rsc/img/08_variado1/variado2_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideVariado3{
+		background: url(../rsc/img/08_variado1/variado3_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideVariado4{
+		background: url(../rsc/img/08_variado1/variado4_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideVariado5{
+		background: url(../rsc/img/08_variado1/variado5_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideVariado6{
+		background: url(../rsc/img/08_variado1/variado6_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideVariado7{
+		background: url(../rsc/img/08_variado1/variado7_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideVariado8{
+		background: url(../rsc/img/08_variado1/variado8_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideVariado9{
+		background: url(../rsc/img/08_variado1/variado9_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideVariado10{
+		background: url(../rsc/img/08_variado1/variado10_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideVariado11{
+		background: url(../rsc/img/08_variado1/variado11_L_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+
+
+}	
+
+
+@media screen and (max-width: 768px){
+	.slideVariado1{
+		background: url(../rsc/img/08_variado1/variado1_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideVariado2{
+		background: url(../rsc/img/08_variado1/variado2_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideVariado3{
+		background: url(../rsc/img/08_variado1/variado3_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideVariado4{
+		background: url(../rsc/img/08_variado1/variado4_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideVariado5{
+		background: url(../rsc/img/08_variado1/variado5_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideVariado6{
+		background: url(../rsc/img/08_variado1/variado6_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideVariado7{
+		background: url(../rsc/img/08_variado1/variado7_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideVariado8{
+		background: url(../rsc/img/08_variado1/variado8_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideVariado9{
+		background: url(../rsc/img/08_variado1/variado9_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideVariado10{
+		background: url(../rsc/img/08_variado1/variado10_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideVariado11{
+		background: url(../rsc/img/08_variado1/variado11_M_diseno.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+
+}

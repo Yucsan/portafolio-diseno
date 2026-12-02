@@ -1,0 +1,972 @@
+	#cajaBodegon{
+		position: relative;
+		height: 450px;
+		z-index: 100;	
+		overflow: hidden;
+		background: white;
+	}
+/*========== CIUDAD ====*/
+	.ciudadNone{
+		position: absolute;
+		width: 100%;
+		bottom: 0;
+		opacity: 0;
+	}
+
+	.ciudad{
+		position: absolute;
+		width: 100%;
+		bottom: 0;
+		opacity: 0;
+		animation-name: city;
+    	animation-duration: 25s;
+    	animation-iteration-count: infinite;
+    	animation-timing-function: ease-in-out;
+    	animation-play-state: paused;
+	}
+		@keyframes city {
+    0%{ 
+    		bottom: -20%;
+    		opacity: 1;
+    		z-index: -10;
+    	}
+    3%{ 
+    		bottom: 0;
+    		opacity: 1; 
+    	}
+    90%{ 
+    	opacity: 1; 
+    }
+    100%{ opacity: 0; }
+  }
+
+
+/*=========== PUENTE =============*/
+.puenteNone{
+	position: absolute;
+	opacity: 0;
+	bottom: 0;
+	left: 37.5%;
+	transform: translateX(-50%);
+}
+.puente{
+	position: absolute;
+	bottom: 0;
+	left: 37.5%;
+	transform: translateX(-50%);
+	animation-name: puente;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  animation-play-state: paused;
+}
+
+@keyframes puente {
+  0%  { 
+  			bottom: -50%;
+  			opacity: 0;
+  			z-index: -10;
+  	  }
+  3% { 	
+  			bottom: -50%;
+  			opacity: 0%;
+  			z-index: -10;
+  	  }
+  5% {
+  			bottom: 0;
+  			opacity: 100%;
+  			z-index: 0;
+  		}	
+  90% { opacity: 100%; }
+  100%{ opacity: 0; }
+}
+.torreNone{
+	opacity: 0;
+	position: absolute;
+	bottom: 0;
+	left: 59%;
+	transform: translateX(-50%);
+}
+.torre{
+	position: absolute;
+	bottom: 0;
+	left: 59%;
+	transform: translateX(-50%);
+	animation-name: torre;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  animation-play-state: paused;
+}
+
+@keyframes torre {
+  0%	{ 
+  			bottom: -50%;
+  			opacity: 0;
+  			z-index: -10;
+  		}
+  4%	{ 
+  			bottom: -50%;
+  			opacity: 0%;
+  			z-index: -10; 
+  	 	}
+  7%	{
+  			bottom: 	0%;
+  			opacity: 100%;
+  			z-index: 0;
+      }	
+  90% { opacity: 100%; }
+  100%{ opacity: 0; }
+}
+/* ======================== CELULAR ===========*/
+.celularNone{
+		position: absolute;
+		opacity: 0;
+		bottom: 0;
+		left: 50%;
+		transform: translateX(-50%);
+}		
+.celular{
+		position: absolute;
+		bottom: 0;
+		left: 50%;
+		transform: translateX(-50%);
+		animation-name: caja_movil;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-play-state: paused;
+}
+
+@keyframes caja_movil {
+  0%{ opacity: 0;}
+  7%{ opacity: 0%; }
+  9%{ opacity: 100%;}	
+  90%{ opacity: 100%; }
+  100%{ opacity: 0; }
+}
+
+/*======================== MUJER Y CHICO ===========*/
+.anima_chica_none{
+		position: absolute;
+		opacity: 0;
+		bottom: 0;
+	}
+
+.anima_chica{
+		position: absolute;
+		bottom: 0;
+		transform: translateX(-50%);
+		animation-name: chicaMovil;
+  		animation-duration: 25s;
+  		animation-iteration-count: infinite;
+  		animation-timing-function: ease-in-out;
+  		animation-play-state: paused;
+}
+
+@keyframes chicaMovil {
+    0%  { opacity: 0;
+    			left: 0%; 
+    		}
+
+    3% { opacity: 0%;
+    			left: 0%;
+    		}
+    7% { opacity: 100%;
+    			left: 43%;
+    	  }
+    90% { 
+    			opacity: 100%;
+    			left: 43%; 
+        }
+    100%{ opacity: 0;
+    			left: 43%;
+    		 }
+}
+.chico_celular_none{
+	position: absolute;
+	bottom: -26px;
+	opacity: 0;
+}
+.chico_celular{
+	position: absolute;
+	bottom: -26px;
+	transform: translateX(-50%);
+	animation-name: chicoMovil;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+	animation-play-state: paused;
+	z-index: 10;
+}
+
+@keyframes chicoMovil {
+    0%  { opacity: 0;
+    			left: 90%;
+    		}
+    4% { opacity: 0%;
+    			left: 90%;
+    		}
+    8% { opacity: 100%;
+    			left: 56%;
+    	  }
+    90% { 
+    			opacity: 100%;
+    			left: 56%; 
+        }
+    100%{ opacity: 0;
+    			left: 56%;
+    		 }
+}
+
+/*======================  EMOTICONS */
+
+.emo{
+	position: absolute;
+	width: 50px;
+}
+
+.kiss_None{
+	position: absolute;
+	width: 50px;
+	left: 39%;
+	bottom: 33%;
+	opacity: 0;
+}
+.kiss{
+	position: absolute;
+	width: 50px;
+	left: 39%;
+	bottom: 33%;
+	animation-name: kiss;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  animation-play-state: paused;
+}
+
+@keyframes kiss {
+   0%  { 
+   			opacity: 0;
+   			transform: scale(5);
+   	   }
+   7% {
+   			opacity: 0;
+   			transform: scale(5);
+   		 }	
+   9% { 
+   			opacity: 100%;
+   			transform: scale(1); 
+   		 }
+   90% { 
+   			opacity: 100%; 
+   		 }
+   100%{ opacity: 0; }
+
+}
+
+.silence_none{
+	position: absolute;
+	width: 50px;
+	left: 32%;
+	bottom: 48%;
+	opacity: 0;
+}
+
+.silence{
+	position: absolute;
+	width: 50px;
+	left: 32%;
+	bottom: 48%;
+	animation-name: silence;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  animation-play-state: paused;
+}
+
+@keyframes silence {
+   0%  { 
+   			opacity: 0;
+   			transform: scale(5);
+   	  }
+   8% {
+   			opacity: 0;
+   			transform: scale(5);
+   		}	
+   10% { 
+   			opacity: 100%;
+   			transform: scale(1); 
+   		}
+   90% { 
+   			opacity: 100%; 
+   }
+   100%{ opacity: 0; }
+}
+.lengua_none{
+	position: absolute;
+	width: 50px;
+	left: 55%;
+	bottom: 43%;
+	opacity: 0;
+}
+.lengua{
+	position: absolute;
+	width: 50px;
+	left: 55%;
+	bottom: 43%;
+	animation-name: lengua;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  animation-play-state: paused;
+}
+@keyframes lengua {
+   0%  { 
+   			opacity: 0;
+   			transform: scale(5);
+   	  }
+   9% {
+   			opacity: 0;
+   			transform: scale(5);
+   		}	
+   11% { 
+   			opacity: 100%;
+   			transform: scale(1); 
+   		}
+   90% { 
+   			opacity: 100%; 
+   }
+   100%{ opacity: 0; }
+}
+.secret_none{
+	position: absolute;
+	left: 42%;
+	bottom: 63%;
+	opacity: 0;
+}
+.secret{
+	position: absolute;
+	width: 50px;
+	left: 42%;
+	bottom: 63%;
+	animation-name: secret;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  animation-play-state: paused;
+}
+
+@keyframes secret {
+   0%  { 
+   			opacity: 0;
+   			transform: scale(5);
+   	  }
+   10% {
+   			opacity: 0;
+   			transform: scale(5);
+   		}	
+   12% { 
+   			opacity: 100%;
+   			transform: scale(1); 
+   		}
+   90% { 
+   			opacity: 100%; 
+   }
+   100%{ opacity: 0; }
+}
+
+.shame_none{
+	position: absolute;
+	width: 50px;
+	left: 60%;
+	bottom: 73%;
+	opacity: 0;
+}
+
+.shame{
+	position: absolute;
+	width: 50px;
+	left: 60%;
+	bottom: 73%;
+	animation-name: shame;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  animation-play-state: paused;
+}
+@keyframes shame {
+   0%  { 
+   			opacity: 0;
+   			transform: scale(5);
+   	  }
+   11% {
+   			opacity: 0;
+   			transform: scale(5);
+   		}	
+   13% { 
+   			opacity: 100%;
+   			transform: scale(1); 
+   		}
+   90% { 
+   			opacity: 100%; 
+   }
+   100%{ opacity: 0; }
+}
+
+/*=========== devil =========*/
+.devilcaja_none{
+	position: absolute;
+	left: 61%;
+	bottom: 33%;
+	opacity: 0;
+}
+.devilcaja{
+
+	position: absolute;
+	left: 61%;
+	bottom: 33%;
+	animation-name: devil;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-play-state: paused;
+}
+@keyframes devil {
+  0%{ opacity: 0;}
+  14%{ opacity: 0;}
+  16%{ opacity: 1;}	
+  90%{ opacity: 1;}
+  100%{ opacity: 0; }
+}
+/*=========================== BURBUJAS*/
+.buble{
+	position: absolute;
+	width: 50px;
+	position: absolute;
+	width: 75px;
+}
+.buble_izq1_none{
+	position: absolute;
+	width: 75px;
+	left: 33%;
+	opacity: 0;
+}
+.buble_izq1{
+	position: absolute;
+	width: 75px;
+	left: 33%;
+	bottom: 37%;
+	animation-name: buble_izqA;
+	animation-duration: 25s;
+	animation-iteration-count: infinite;
+	animation-timing-function: ease-in-out;
+	animation-play-state: paused;
+}
+@keyframes buble_izqA {
+	0%	{ opacity: 0;
+		transform: scale(0.1);
+	}
+
+	8%	{ opacity: 0;
+		transform: scale(0.1);
+	}
+
+	10%	{ opacity: 1;
+		transform: scale(1.5);
+	}
+
+	11% { opacity: 1;
+		transform: scale(1);
+	}
+
+	90% { opacity:  1;}
+	100%{ opacity: 0; }
+}
+
+.buble_izq2_none{
+	position: absolute;
+	width: 75px;
+	left: 40%;
+	bottom: 47%;
+	opacity: 0;
+}
+
+.buble_izq2{
+	position: absolute;
+	width: 75px;
+	left: 40%;
+	bottom: 47%;
+	animation-name: buble_izqB;
+	animation-duration: 25s;
+	animation-iteration-count: infinite;
+	animation-timing-function: ease-in-out;
+	animation-play-state: paused;
+}
+
+@keyframes buble_izqB {
+	0%	{ opacity: 0;
+		transform: scale(0.1);
+	}
+
+	9%	{ opacity: 0;
+		transform: scale(0.1);
+	}
+
+	11%	{ opacity: 1;
+		transform: scale(1.5);
+	}
+
+	12% { opacity: 1;
+		transform: scale(1);
+	}
+
+	90% { opacity:  1;}
+	100%{ opacity: 0; }
+}
+
+.buble_der1_none{
+	position: absolute;
+	width: 75px;
+	left: 60%;
+	bottom: 57%;
+	opacity: 0;
+}
+.buble_der1{
+	position: absolute;
+	width: 75px;
+	left: 60%;
+	bottom: 57%;
+	animation-name: buble_derA;
+	animation-duration: 25s;
+	animation-iteration-count: infinite;
+	animation-timing-function: ease-in-out;
+	animation-play-state: paused;
+}
+@keyframes buble_derA {
+	0%	{ opacity: 0;
+		transform: scale(0.1);
+	}
+
+	10%	{ opacity: 0;
+		transform: scale(0.1);
+	}
+
+	12%	{ opacity: 1;
+		transform: scale(1.5);
+	}
+
+	13% { opacity: 1;
+		transform: scale(1);
+	}
+
+	90% { opacity:  1;}
+	100%{ opacity: 0; }
+}
+
+.buble_der2_none{
+	position: absolute;
+	width: 75px;
+	left: 65%;
+	bottom: 40%;
+	opacity: 0;
+}
+
+.buble_der2{
+	position: absolute;
+	width: 75px;
+	left: 65%;
+	bottom: 40%;
+	animation-name: buble_derB;
+	animation-duration: 25s;
+	animation-iteration-count: infinite;
+	animation-timing-function: ease-in-out;
+	animation-play-state: paused;
+}
+@keyframes buble_derB {
+	0%	{ opacity: 0;
+		transform: scale(0.1);
+	}
+
+	11%	{ opacity: 0;
+		transform: scale(0.1);
+	}
+
+	13%	{ opacity: 1;
+		transform: scale(1.5);
+	}
+
+	14% { opacity: 1;
+		transform: scale(1);
+	}
+
+	90% { opacity:  1;}
+	100%{ opacity: 0; }
+}
+
+/*================================== RESPONSIVE  =========  */
+
+
+@media screen and (max-width: 1150px){
+
+	.puenteNone{
+		left: 29.5%;
+	}
+	.puente{
+		left: 29.5%;
+	}
+
+	.torreNone{
+		left: 65%;
+	}
+	.torre{
+		left: 65%;
+	}
+
+	@keyframes chicaMovil {
+    0%  { opacity: 0;
+    			left: 0%; 
+    		}
+
+    3% { opacity: 0%;
+    			left: 0%;
+    		}
+    7% { opacity: 100%;
+    			left: 38%;
+    	  }
+    90% { 
+    			opacity: 100%;
+    			left: 38%; 
+        }
+    100%{ opacity: 0;
+    			left: 38%;
+    		}
+	}
+
+	@keyframes chicoMovil {
+    0%  { opacity: 0;
+    			left: 90%;
+    		}
+    4% { opacity: 0%;
+    			left: 90%;
+    		}
+    8% { opacity: 100%;
+    			left: 60%;
+    	  }
+    90% { 
+    			opacity: 100%;
+    			left: 60%; 
+        }
+    100%{ opacity: 0;
+    			left: 60%;
+    		 }
+	}
+
+	.kiss_None{
+		left: 19%;
+	}
+	.kiss{
+		left: 19%;
+	}
+	.silence_None{
+		left: 15%;
+	}
+	.silence{
+		left: 15%;
+	}
+	.lengua_None{
+		left: 75%;
+	}
+	.lengua{
+		left: 75%;
+	}
+	.secret_None{
+		left: 27%;
+	}
+	.secret{
+		left: 27%;
+	}
+	.shame_None{
+		left: 70%;
+	}
+	.shame{
+		left: 70%;
+	}
+	.devilcaja_None{
+		left: 71%;
+	}
+	.devilcaja{
+		left: 71%;
+	}
+
+	.buble_izq1_none{
+		left: 25%;
+	}
+	.buble_izq1{
+		left: 25%;
+	}
+	.buble_izq2_none{
+		left: 33%;
+	}
+	.buble_izq2{
+		left: 33%;
+	}		
+	.buble_der1_none{
+		left: 60%;
+	}
+	.buble_der1{
+		left: 60%;
+	}
+	.buble_der2_none{
+		left: 65%;
+	}
+	.buble_der2{
+		left: 65%;
+	}	
+
+
+
+}
+
+/*================================================== 530 */
+
+
+@media screen and (max-width: 530px){
+	@keyframes city {
+    0%{ 
+    		bottom: -20%;
+    		opacity: 0;
+    		z-index: -10;
+    	}
+    5%{ 
+    		bottom: 0;
+    		opacity: 100%; 
+    	}
+    90%{ 
+    	opacity: 100%; 
+    }
+    100%{ opacity: 0; }
+  }
+
+	#imgCelu{
+		height: 320px;
+	}
+	.puenteNone{
+		width: 39%;
+		left: 19.5%;
+	}
+	.puente{
+		width: 39%;
+		left: 19.5%;
+	}
+
+	.torreNone{
+		width: 22%;
+		left: 83%;
+	}
+	.torre{
+		width: 22%;
+		left: 83%;
+	}
+
+	@keyframes chicaMovil {
+		#mujer_celular{
+			width: 22%;
+		}
+    0%  { opacity: 0;
+    			left: 0%; 
+    		}
+
+    3% { opacity: 0%;
+    			left: 0%;
+    		}
+    7% { opacity: 100%;
+    			left: 31%;
+    	  }
+    90% { 
+    			opacity: 100%;
+    			left: 31%; 
+        }
+    100%{ opacity: 0;
+    			left: 31%;
+    		}
+	}
+
+	@keyframes chicoMovil {
+		#chico_celular{
+			width: 27%;
+		}
+
+    0%  { opacity: 0;
+    			left: 90%;
+    		}
+    4% { opacity: 0%;
+    			left: 90%;
+    		}
+    8% { opacity: 100%;
+    			left: 70%;
+    	  }
+    90% { 
+    			opacity: 100%;
+    			left: 70%; 
+        }
+    100%{ opacity: 0;
+    			left: 70%;
+    		 }
+	}
+
+	.kiss_None{
+		width: 38px;
+		left: 8%;
+		bottom: 28%;
+	}
+	.kiss{
+		width: 38px;
+		left: 8%;
+		bottom: 28%;
+	}
+	.silence_None{
+		width: 38px;
+		left: 12%;
+	}
+	.silence{
+		width: 38px;
+		left: 12%;
+	}
+	.lengua_None{
+		width: 38px;
+		left: 84%;
+		bottom: 50%;
+	}
+	.lengua{
+		width: 38px;
+		left: 84%;
+		bottom: 50%;
+	}
+	.secret_None{
+		width: 38px;
+		left: 4%;
+	}
+	.secret{
+		width: 38px;
+		left: 4%;
+	}
+	.shame_None{
+		width: 38px;
+		left: 70%;
+	}
+	.shame{
+		width: 38px;
+		left: 70%;
+	}
+	.devilcaja_None{
+		width: 38px;
+		left: 87%;
+	}
+	.emo{
+		width: 38px;
+	}
+	.devilcaja{
+		width: 38px;
+		left: 87%;
+	}
+
+	.buble_izq1_none{
+		left: 13%;
+		width: 70px;
+	}
+	.buble_izq1{
+		left: 13%;
+		width: 70px;
+	}
+	.buble_izq2_none{
+		left: 19%;
+		width: 70px;
+		bottom: 57%; 
+	}
+	.buble_izq2{
+		left: 19%;
+		width: 70px;
+		bottom: 57%; 
+	}		
+	.buble_der1_none{
+		width: 70px;
+		left: 60%;
+		bottom: 62%;
+	}
+	.buble_der1{
+		width: 70px;
+		left: 60%;
+		bottom: 62%;
+	}
+	.buble_der2_none{
+		width: 70px;
+		left: 65%;
+		bottom: 45%;
+	}
+	.buble_der2{
+		width: 70px;
+		left: 65%;
+		bottom: 45%;
+	}	
+
+
+
+}
+
+@media screen and (max-width: 370px){
+
+	#imgCelu{
+		height: 280px;
+	}
+	.anima_chica{
+		height: 155px;
+	}
+	.chico_celular{
+		height: 176px;
+	}
+	.buble_izq2 {
+	  left: 19%;
+	  width: 55px;
+	  bottom: 71%;
+	}
+	.buble_izq1 {
+	  left: 13%;
+	  width: 55px;
+	}
+	.buble_der1 {
+	  width: 55px;
+	  left: 60%;
+	  bottom: 89%;
+	}
+	.buble_der2 {
+	  width: 55px;
+	  left: 65%;
+	  bottom: 57%;
+	}
+	.secret{
+	  width: 30px;
+	}
+	.kiss {
+	  width: 30px;
+	  left: 8%;
+	  bottom: 23%;
+	}
+	.silence {
+	  width: 30px;
+	  left: 18%;
+	  bottom: 51%;
+	}
+	.shame {
+	  width: 30px;
+	  left: 75%;
+	}
+	.lengua{
+		width: 30px;
+	}
+	.emo{
+		width: 30px;
+	}
+
+
+}

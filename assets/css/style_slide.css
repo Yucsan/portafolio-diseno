@@ -1,0 +1,130 @@
+
+
+/*===========================  coquette web slide =====================*/
+
+.slideCoquette1{
+	background: url(../rsc/img/01_slider_coquette/coquette_1L_movil.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideCoquette2{
+	background: url(../rsc/img/01_slider_coquette/coquette_2xL_desktop.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideCoquette3{
+	background: url(../rsc/img/01_slider_coquette/coquette_3xL_desktop.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideCoquette4{
+	background: url(../rsc/img/01_slider_coquette/coquette_4xL_desktop.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+
+/*============= BRILLY ===========*/
+
+.slideBrilly1{
+	background: url(../rsc/img/02_slider_brilly/brilly_1L_movil.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideBrilly2{
+	background: url(../rsc/img/02_slider_brilly/brilly_2XL_movil.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+.slideBrilly3{
+	background: url(../rsc/img/02_slider_brilly/brilly_3XL_movil.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+
+/*=========== ONINDER ==========*/
+
+.slideOninder1{
+	background: url(../rsc/img/03_oninder/oninder_XL_responsive.jpg)no-repeat center center;
+	background-size: cover;
+	height: 100vh;
+}
+
+
+
+
+/*=================================================*/
+
+@media screen and (max-width: 1300px){
+
+	.slideCoquette2{
+		background: url(../rsc/img/01_slider_coquette/coquette_2L_desktop.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	.slideCoquette3{
+		background: url(../rsc/img/01_slider_coquette/coquette_3L_desktop.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	/*== BRILLY ==*/
+	.slideBrilly2{
+		background: url(../rsc/img/02_slider_brilly/brilly_2L_movil.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+	/*== ONINDER == */
+	.slideOninder1{
+		background: url(../rsc/img/03_oninder/oninder_L_responsive.jpg)no-repeat center center;
+		background-size: cover;
+		height: 100vh;
+	}
+
+}
+
+
+
+/*================================================*/
+@media screen and (max-width: 768px){
+	.slideCoquette1{
+		background: url(../rsc/img/01_slider_coquette/coquette_1M_movil.jpg)no-repeat center center;
+		height: 60vh;
+	}
+	.slideCoquette2{
+		background: url(../rsc/img/01_slider_coquette/coquette_2M_desktop.jpg)no-repeat center center;
+		height: 60vh;
+	}
+	.slideCoquette3{
+		background: url(../rsc/img/01_slider_coquette/coquette_3M_desktop.jpg)no-repeat center center;
+		height: 60vh;
+	}
+	.slideCoquette4{
+		background: url(../rsc/img/01_slider_coquette/coquette_4M_desktop.jpg)no-repeat center center;
+		height: 60vh;
+	}
+
+	/*brilly*/
+	.slideBrilly1{
+		background: url(../rsc/img/02_slider_brilly/brilly_1M_movil.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideBrilly2{
+		background: url(../rsc/img/02_slider_brilly/brilly_2M_movil.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	.slideBrilly3{
+		background: url(../rsc/img/02_slider_brilly/brilly_3M_movil.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+	/*oninder*/
+	.slideOninder1{
+		background: url(../rsc/img/03_oninder/oninder_M_responsive.jpg)no-repeat center center;
+		background-size: cover;
+		height: 60vh;
+	}
+
+
+
+}

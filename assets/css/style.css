@@ -1,0 +1,1206 @@
+
+/* CSS PORTAFOLIO 5 AUG 2023 FERNANDO CHANG*/
+
+/*
+==========================
+FUENTES PERSONALIZADAS
+==========================
+*/
+@font-face{
+  font-family: 'Game';
+  src: url('../rsc/fonts/8-bit-pusab.ttf') format('truetype');
+}
+@font-face{
+	font-family: 'sans1';
+	src: url('../rsc/fonts/SourceSansVariable-Roman.otf') format('opentype');
+}
+@font-face{
+  font-family: 'billion';
+  src: url('../rsc/fonts/billiondreams.ttf') format('truetype');
+}
+@font-face{
+  font-family: 'robotoLight';
+  src: url('../rsc/fonts/Roboto-Light.ttf') format('truetype');
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+.navbar-toggler{
+  border: 2px solid white;
+}
+.navbar-toggler:focus{
+  box-shadow: none;
+}
+
+:root{
+--morado: #793DA3;
+--darkm: #3D1C55;
+--swiper-navigation-color :#FF099F;
+--swiper-pagination-color :#FF099F;
+--bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+*{ margin:0px; padding: 0px; 
+  /*box-sizing: border-box;*/
+}
+
+::selection { background: goldenrod; color:white;}
+
+/*swiper gifts*/
+.giftsC{
+  height: 800px;
+}
+  
+.giftsImgs{
+  height: 550px;
+  background: black;
+}
+
+
+
+
+/*CSS GENEREAL*/
+
+a, a:hover{
+    text-decoration:none;
+  }
+
+
+body{
+    /*background-image:url(../rsc/img/fondo_2023.jpg);*/
+    background: white;
+    background-attachment:fixed;
+    background-size: cover;
+    /*background-color: #0e0d12;*/
+    font-family: 'sans1';
+}
+
+ul{
+  padding-left: 0;
+}
+
+
+.navegadorCustom{
+  font-size: 22px;
+  background-color: #9978b5 !important;
+}
+
+.letra1{
+  font-family: 'sans1';
+  font-variation-settings: 'wght' 500;
+  font-size: 18px;
+  color: #9A79B6;
+  margin-top: 10px; text-align: center;
+}
+
+.letra2{
+  font-family: 'sans1';
+  font-variation-settings: 'wght' 500;
+  font-size: 18px;
+  color: white;
+}
+
+.infotxt{
+  color:  auto;
+}
+
+/*SWIPER WEB*/
+
+.contenedorSwiper{
+  display: flex; 
+  width: 100%;
+}
+
+.infoProyect{
+  background: rgb(237, 237, 237);
+  width: 30%; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+}
+
+.lenguajes{
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+}
+
+
+.t1{
+  font-size: 25px;
+  color: #80dfd6;
+} 
+
+.expertise p{
+  color: white; font-size: 25px;
+}
+
+.quote-wrapper {
+  width: 543px;
+  position: relative;
+  margin-top: 35px;
+}
+
+.text {
+  width: 100%;
+  height: 48%;
+
+  position: relative;
+  margin: 0;
+  color: white;
+}
+
+.text p {
+  height: 100%;
+  font-size: 25px;
+  font-variation-settings: 'wght' 300;
+  line-height: 1.55;
+  padding-left: 100px;
+  text-align: justify;
+}
+
+
+.text p::before {
+  content: "";
+  width: 50%;
+  height: 100%;
+  float: right;
+  shape-outside: polygon(108.75% 22.00%, 81.39% -10.44%, 103.61% 61.75%, 138.34% 67.85%);
+}
+
+.custom{
+  background: #793DA3;
+  padding: 7px;
+  border-radius: 5px;
+  color: white;
+  border: none;
+}
+
+.custom1{
+  background: #793DA3;
+  padding: 7px;
+  border-radius: 5px;
+  color: white;
+  border: none;
+  margin-right: 10px;
+}
+
+
+
+/*CSS CURRICULUM*/
+
+/*.bigSection{
+  height: 1300px; 
+  clear: both;
+}*/
+
+.gradiente{
+  background-image: url(../rsc/img/back1.jpg);
+  clip-path: polygon(3px 0px, 101.32% -0.50%, 101.58% 95.34%, 19px 97.16%); width: 100%; height: 200px;
+  background-size: cover;
+}
+.gradiente_dis{
+  background-image: url(../rsc/img/back_dis.jpg);
+  clip-path: polygon(3px 0px, 101.32% -0.50%, 101.58% 95.34%, 19px 97.16%); width: 100%; height: 200px;
+  background-size: cover;
+}
+.gradiente_vid{
+  background-image: url(../rsc/img/back_vid.jpg);
+  clip-path: polygon(3px 0px, 101.32% -0.50%, 101.58% 95.34%, 19px 97.16%); width: 100%; height: 200px;
+  background-size: cover;
+}
+.fot{
+      background-image: url(../rsc/img/back4.png);
+  background-size: cover;
+}
+.wrap1{
+  display: flex;
+  flex-direction: row;
+}
+  .wrap2{
+  display: none;  
+}
+
+.textos{
+  display: flex;
+}
+.redesCV{
+  display: flex;
+}
+.redesSociales{
+  padding-left: 100px;
+}
+
+
+/*.expertise{
+  position: relative; 
+  top: -100px; 
+  left: -23px; 
+  width: 900px;
+}*/
+
+.redesCV{
+  display: flex; 
+  align-items: center;
+}
+
+
+.redesA{
+  display: flex; 
+  align-items: center;
+  margin: 20px;
+}
+
+.redesHijosFooter{
+  color: white; 
+  font-size: 18px;
+  margin: 7px;
+}
+
+/*indice Herramientas*/
+
+.conteTools{
+  width: 50%;
+  margin-left: 100px;
+  margin-top: 3rem;
+}
+
+.tituloHerra{
+
+/*  width: 50%;*/
+  margin: 10px 0px 10px 0px;
+  font-size: 25px;
+  color: #80dfd6;
+
+}
+.wrapHerramientas{
+  display: flex;
+/*  justify-content: space-around;*/
+}
+.tools1{
+  /*background: darkmagenta;*/ 
+  width: 35%;
+  /*color: white;*/
+  font-size: 23px;
+  line-height: 35px;
+}
+.tools2{
+  /*background: pink; */
+  width: 35%;
+  /*color: white;*/
+  font-size: 23px;
+  line-height: 35px;
+}
+.listTools1{
+  list-style: none;
+/*  margin: 20px; 
+  position: relative;
+  left:  50%;
+  transform: translate(-50%);*/
+}
+
+/*HTML DISEÑO */
+
+
+.contenedorSwiperDis1{
+  display: flex; 
+  width: 80%; 
+  margin-top: 60px;
+  flex-direction: column;
+}
+
+.infoProyectDis{
+  background: rgba(77, 18, 100, 0.52); 
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  width: 100%;
+  
+}
+
+.res_logos{
+  width: 130px; 
+  z-index: 100; 
+  position: relative; 
+  left: 0;
+}
+.titulos_res{
+  margin-top: 10px;
+  text-align: left;
+}
+
+
+/*===============================REVIZAR*/
+
+/*NavBar*/
+
+.btnsNav{
+  padding-top: 20px;
+  padding-right: 25px !important ;
+}
+
+.swiper-pagination-bullet {
+  width: 20px;
+  height: 20px;
+  text-align: center;
+  line-height: 20px;
+  font-size: 12px;
+  color: white;
+  opacity: 1;
+  background: rgba(215, 67, 228, 0.37);
+}
+.swiper-pagination-bullet-active {
+  color: #fff;
+  background: #ff099f;
+}
+
+
+
+  .gradiente{
+    background-image: url(assets/rsc/img/back1.jpg);
+    background-size: cover;
+  }
+
+  .fot{
+    background-image: url(../rsc/img/back4.png);
+    background-size: cover;
+  }
+
+  /*== CSS == */
+  .custom{
+    background: #793DA3;
+    padding: 7px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+  }
+
+  .custom1{
+    background: #793DA3;
+    padding: 7px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    margin-right: 10px;
+  }
+
+  .swiper-container{
+    height: auto;
+  }
+
+/*===============================REVIZAR*/
+
+
+
+
+/*========================================================= ESTILOS 16/01/2023 ===============================================================*/
+  
+
+  /*=== textos1 ====*/
+
+  .infohijo{
+    width: 80%; margin: 20px;
+  }
+
+/* enlaces Portafolio CV*/
+
+  .cajaEnlacesCV{
+    display: flex; 
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+  .subCajaEnlacesCV{
+    width: 80%; display: flex; justify-content: space-around;
+  }
+  .btnCv{
+    font-size: 1.3rem;
+    color: #793DA3;
+    border: 2px solid #793DA3;
+    border-radius: 30px;
+    padding: 2px 14px;
+  }
+
+
+
+
+
+  /*=== cabecera CUURICULUM ===== */
+
+  .bloqueLogo{
+    width: 60%; 
+    display: flex;
+    justify-content: right;
+  }
+  .imagenFer{
+    width: 400px;
+  }
+  #logo2023{
+    margin-right: 100px;
+    width: 550px;
+  }
+
+  .lineaHeader{
+    border: solid 2px #9978b5;
+    margin: 0 0 2rem 0;
+    width: 90%;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+  }
+
+  .cajaCabezaCV{
+    display: flex;
+  }
+  .contenedorFoto{
+    width: 40%;
+  }
+  
+  .t2custom{
+    margin-top: 1rem;
+  }
+
+  /* CSS TEXTO Y BOTONES DE CONTACTO */
+  .textoIntro{
+    width: 100%;
+    font-size: 1.5rem;
+    text-align: justify;
+  }
+
+  .redesHijos {
+    color: black;
+    font-size: 18px;
+    margin: 7px;
+  }
+
+  /*.txtIntroCV{
+    margin: 0 2rem 0 100px; width: 85%;
+  }*/
+
+  .ancho90{
+    width: 90%;
+  }
+
+  /* ============================================= CSS MENU FLOTANTE ===*/
+
+  .conteMenuFlotante{
+    flex-direction: column;
+    display: flex;
+  }
+
+  .tituloMenuFlotante{
+    color: orange;
+    font-size: 1.4rem;
+    /*
+    width: 16px;
+    word-wrap: break-word;
+    text-align:center;
+    */
+  }
+  .flechaUp{
+    font-size: 3rem;
+    color: white;
+    text-decoration: none;
+  }
+  .flechaUp:hover{
+    color: black;
+  }
+
+  #menuFlotante {
+    background: #9978b5;
+    color: white;
+    display: none;
+    flex-direction: column;
+    width: 10rem;
+    position: fixed;
+    right: 0;
+    top: 25%;
+    padding: 10px;
+    border-radius: 15px 0  0 25px;
+    z-index: 1000;
+  }
+
+  .itemFlotante{
+    font-weight: bold;
+    color: white;
+    z-index: 100;
+    font-size: 1.5rem;
+  }
+
+  .itemFlotante:hover{
+    color: black;
+  }
+  .activo{
+    color: orange;
+  }
+  
+  .soloMovil{
+  	display: none;
+  }
+
+
+  /* ==============================TITULAR CATEGORIA PAGINA ===================*/
+  .cajaCategoriaPagina{
+    text-align: center;
+  }
+  .imgTitular{
+    width: 500px; margin-top: 1.2rem; margin-bottom: 1.2rem;
+  }
+
+
+  .fondoGris{
+    background: #ededed;
+  }
+	.cajaTituloanimacion{
+		display: flex; justify-content: center;
+	}
+	.cajaTituloanimacion2{
+		display: flex; justify-content: center; width: 100%;
+    border-top: 3rem solid white;
+	}
+	.txtcolor{
+		color: #793DA3;
+	}
+	.subCajaTitulo{
+		width: 80%; background: #ededed; 
+
+    border-top: solid 8px white;
+	}
+	.tituloAnimacion{
+		font-size: 1.5rem;
+	}
+
+
+	/* == CSS ANIMACION COQUETTE */
+	#cajaAnimaCoquette{
+		display: flex;
+		align-items: center;
+    flex-direction: column;
+	}
+
+	.coquetteBanner{
+		position: relative;
+		background: black;
+		width: 100%;
+    overflow: hidden;
+	}
+  .particles-js-canvas-el{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 100;
+    top: 0;
+  }
+
+  .cajaProyectosWeb{
+  	display: flex; flex-direction: column; align-items: center;
+  }
+
+  /*== BARRA DE DIAPOSITIVAS Y DESCRIPCION DEL PROYECTO ===*/
+  .barraDiapositivas{
+  	background: #ededed; 
+    width: 100%; 
+    font-size: 1.5rem; 
+    height: 10vh; 
+    display: flex;
+    text-align: center;
+  }
+  .marginAuto{margin: auto;}
+
+  .btnVisitarWeb{
+    display: flex; justify-content: center;
+  }
+
+
+  /* === CONTENIDOS === */
+  .logoProyecto{
+    width: 200px;
+    z-index: 100;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+   .logoProyectoDelta{
+    width: 120px;
+    z-index: 100;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+
+
+  .tituloAnimaciones{
+    padding: 1rem;
+    text-align: center;
+  }
+
+/*==== CONTACTO ====*/
+  .contacto{
+    padding-left: 100px;
+  }
+  
+  .titulos1{
+    font-size: 1.5rem;
+    color: #9978b5; font-weight: bold;
+    padding-left: 100px;
+  }
+  
+  .titulos2{
+    font-size: 1.5rem;
+    color: #9978b5; font-weight: bold;
+  }
+  
+  #secContacto{
+    margin-bottom: 2rem;
+  }
+  .imagenesContacto{
+    width: 40px;
+    width: 40px;
+  }
+  .redesSocialesFooter{
+    justify-content: center;
+    display: flex;
+  }
+
+  /* CSS pasado */
+  .letra{
+    font-family: 'sans1';
+    font-size: 20px;
+  }
+  .ancho1{
+    font-variation-settings: 'wght' 400;
+    color:  white;
+  }
+  .ancho2{
+    font-variation-settings: 'wght' 700;
+  }
+  
+  /*CSS Actual*/
+  .expertise p {
+    color: black;
+    font-size: 25px;
+  }
+
+  /*============ SECCION MAS WEBS ============*/
+
+  .cajaSeccionMas{
+    border-top: white 3rem solid;
+  }
+  .titularMas{
+    text-align: center; padding: 20px;
+  }
+
+  .webs2{
+    width: 150px;
+    height: 100%;
+    margin: 1rem;
+  }
+  .cajaWebs2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 2rem;
+    flex-wrap: wrap;
+  }
+  .textoComplemento{
+    text-align: center;
+  }
+
+/*======= DISEÑO TEXTO CONTENIDO ============*/
+
+.customLogos{
+    width: 150px;
+    height: 100%;
+    margin: 5px;
+  }
+  .caja2Logos{
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+  }
+
+
+
+
+  /*=========== PÁGINA VIDEO =====*/
+
+
+  .fondoVideoVirilXl{
+    background: url(../rsc/img/09_video/virilxl.jpg)no-repeat center center;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+  }
+
+  video{
+    object-fit: contain;
+    overflow-clip-margin: content-box;
+    overflow: clip;
+  }
+    /*== NUEVO CSS ==*/
+  .contenedorVideos1{
+    display: flex;
+    width: 100%;
+  }
+  .casillaVideo{
+    height: 10vh; background: pink; width: 100%;
+  }
+
+  @media screen and (max-width: 1935px){
+  .contenedorVideos1 {
+    flex-direction: column;
+  }
+
+}
+
+  /*======= FOOTER =============*/
+
+  footer{
+    background: black;
+  }
+
+  .txtfooter{    
+    font-family: 'sans1'; 
+    font-variation-settings: 'wght' 500;
+    font-size: 22px;
+  }
+  .txtfooter2{    
+    font-family: 'sans1'; 
+    font-variation-settings: 'wght' 500;
+    font-size: 22px;
+    color: white;
+  }
+  .footerPoliticas{
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+  }
+  .fot{
+    padding-top: 5rem;
+    padding-bottom: 1rem;
+    text-align: center;
+  }
+  .fot2{
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    text-align: center;
+  }
+  .footerPoliticas{
+    width: 100%; width: 100%; display: flex; justify-content: center; padding-bottom: 8rem;
+  }
+  .footerEnlaces{
+    width: 35%;
+    justify-content: space-evenly;
+    display: flex;
+  }
+  .enlacesP{
+      color: white;
+      text-decoration: none;
+      font-family: robotoLight;
+      font-size: 0.7rem;
+  }
+  .enlacesp:hover{
+    color: orange;
+  }
+  .logoFooter{
+    width: 400px;
+  }
+  .textoCierre{
+    text-align: center;
+    color: white;
+    font-size: 0.6rem;
+    font-family: robotoLight;
+    padding-bottom: 4rem;
+  }
+
+
+
+
+/*========================================================= ESTILOS 16/01/2023 ===============================================================*/
+
+
+
+
+/*=============== MEDIA QUERYS =========================*/
+
+
+
+/*DESKTOP*/
+@media screen and (max-width: 1935px){
+    
+	.contenedorSwiper{
+	flex-direction: column;
+	}
+	.infoProyect{
+	  width: 100%; 
+	}
+	.infohijo{
+	 margin: 20px 0px 20px 0px; 
+	}
+	.lenguajes{
+	  display: flex;
+	  flex-direction: row;
+	}
+
+}
+
+@media screen and (max-width: 1500px){
+
+  .subCajaTitulo {
+    width: 100%;
+  }
+
+  	/* =============================== Menu flotante Movil =================*/
+  #menuFlotante{
+    display: flex;
+    flex-direction: row-reverse;
+    width: auto;
+    align-items: center;
+    background: rgba(153, 120, 181, 0.8);
+    top: 35%;
+    padding: 6px 4px 3px 6px;
+    border-radius: 10px 0 0 10px;
+  }
+  .conteMenuFlotante{
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    /*margin: 0px 10px 0px 0px;*/
+  }
+  .tituloMenuFlotante{
+    width: 16px;
+    word-wrap: break-word;
+    text-align:center;
+    line-height: 22px;
+    display: none;
+  }
+  .itemFlotante{
+  	writing-mode: vertical-lr;
+  	margin: 10px;
+  	margin: 4px 0px 5px;
+  	display: flex;
+  }
+  .flechaUp{
+  	font-size: 2.2rem;
+  }
+  .soloMovil{
+  	display: block;
+  	margin: 10px 0px 2px 0px;
+  }
+
+
+
+  /* =============== FOOTER ==*/
+  .footerEnlaces{
+  	width: 65%;
+  }
+
+}
+
+
+
+
+
+@media screen and (max-width: 1270px){
+
+  .wrap1{
+    display: none;
+  }
+  .wrap2{
+    display: block;
+  }
+  .textos{
+    flex-direction: column;
+  }
+  .quote-wrapper {
+    width: 100%;
+    position: relative;
+    margin-top: 35px;
+  }
+  .redesSociales{
+    padding-left: 0px;
+    display: flex;
+    justify-content: center;
+  }
+  .expertise{
+    position: relative; 
+    top: 0px; 
+    left: auto; 
+    width: auto;
+    padding: 50px;
+  }
+  .bigSection{
+    height: auto; 
+    clear: both;
+  }
+  .text p{
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+  .shape{
+    display: none;
+  }
+  .conteTools{
+    width: 50%;
+    margin-left: 50px;
+  }
+  .tools1{
+    width: 50%;
+  }
+  .tools2{
+    width: 50%;
+  }
+  .cajaCabezaCV{
+    margin-top: 2rem;
+    flex-direction: column;
+    align-items: center;
+  }
+  .contenedorFoto{
+    width: auto;
+    text-align: center;
+  }
+  .imagenFer{
+    width: 80%;
+  }
+  #logo2023{
+    margin-right: 0;
+  }
+  .bloqueLogo{
+  	justify-content: center;
+  }
+
+
+}
+
+@media screen and (max-width: 1024px){
+
+
+
+}
+
+@media screen and (max-width: 900px){
+
+
+.lenguajes{
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+}
+
+
+@media screen and (max-width: 768px){
+
+	.textoIntro {
+	  text-align: left;
+	}
+
+  .subCajaEnlacesCV {
+    flex-direction: column;
+    align-items: center;
+  }
+  .btnCv{
+    width: 250px;
+    margin: 10px 0px;
+    text-align: center;
+  }
+
+	/*=== TITULOS WEB MOVIL ====*/
+	.titulosWEB{
+		font-size: 1.4rem;
+	}
+	.tituloAnimacion {
+  	font-size: 1.2rem;
+  	line-height: 20px;
+  	padding: 5px 0 0 0px;
+	}
+	.barraDiapositivas {
+		font-size: 1.2rem;
+		line-height: 20px;
+	}
+
+  /*===== MENU FLOTANTE =====*/
+
+   .flechaUp{
+    font-size: 1.5rem;
+
+  }
+
+
+  .itemFlotante{
+
+    font-size: 1rem;
+  }
+
+
+  /* ======== FOOTER  MOVIL =============*/
+
+  .fot{
+  	text-align: left;
+  	margin: 0 0 0 20px;
+  }
+  .redesA{
+  	margin: 0 0 14px 20px;
+  }
+  .fot2{
+  	text-align: left;
+  	margin: 0 0 0 20px;
+  }
+  .footerPoliticas{
+  	height: 200px;
+		justify-content: left;
+		padding: 0 0 0 20px;
+  }
+  .footerEnlaces{
+  	flex-direction: column;
+  	width: 100%;
+  }
+  .enlacesP{
+  	font-size: 1rem;
+  }
+  .textoCierre{
+  	text-align: left;
+  	font-size: 0.8rem;
+  	padding: 0 0 4rem 20px;
+  }
+  .redesSocialesFooter{
+  	flex-direction: column;	
+  }
+
+
+
+}
+
+@media screen and (max-width: 698px){
+
+  .res_logos{
+    left: 50%; 
+    transform: translateX(-50%);
+  }
+  .titulos_res{
+    text-align: center;
+  }
+  .redesSociales {
+      padding-left: 0px;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 80%;
+      position: relative;
+      left:  50%;
+      transform: translateX(-50%);
+  }
+  .titulo{
+    font-size: 27px;
+  }
+  .text p {
+    font-size: 20px;
+  }
+  .expertise p{
+    font-size: 21px;
+  }
+  .conteTools{
+    width: auto;
+  }
+  .wrapHerramientas {
+      flex-direction: column;
+  }
+
+}
+
+
+@media screen and (max-width: 640px){
+
+  .giftsC{
+    height: auto;
+   /* width: 100%;*/
+  }
+  .giftsImgs{
+    height: auto;
+    width: 100%;
+  }
+
+  
+}
+
+
+@media screen and (max-width: 600px){
+
+  .bloqueLogo{
+    width: 90%;
+  }
+  #logo2023{
+    width: 100%;
+  }
+  .redesCV{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
+
+@media screen and (max-width: 500px){
+
+  .imgTitular{
+    width: 80%;
+  }
+  .enlacesCV{
+    width: 100%;
+  }
+  
+  .expertise{
+    padding: 20px;
+    font-size: 1.25rem;
+  }
+  #secContacto {
+    margin-bottom: 0;
+  }
+  .tools1{
+    font-size: 1.3rem;
+  }
+  .logoFooter{
+    width: 75%;
+  }
+
+  .barraDiapositivas {
+    font-size: 1rem;
+  }
+
+
+
+
+}
+
+
+@media screen and (max-width: 435px){
+
+
+  .expertise {
+    font-size: 1.2rem;
+  }
+  .expertise p{
+    font-size: 1.2rem;
+    text-align: left;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

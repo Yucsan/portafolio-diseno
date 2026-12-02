@@ -1,0 +1,328 @@
+@font-face{
+    font-family: 'MontserratBold';
+    src: url('../rsc/fonts/Montserrat-Bold.ttf') format('truetype');
+ }
+
+.swiper2{
+   width: 100%;
+   height: auto;
+}
+
+
+.ibizaBanner{
+    overflow: hidden; background: transparent;
+  }
+  .caja_banner{
+    background: transparent; width: 100%;
+  }
+/*=================== VEGAN LUBES =======================*/
+  #letras1{
+    width: 200%;
+    font-family: MontserratBold; 
+    font-size: 20vw; color: white; letter-spacing: 5px;
+    position: absolute;
+    top: 70%;
+    opacity: 0.7;
+    transform: translateY(-50%);
+    animation-name: letrasA;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    mix-blend-mode: plus-lighter;
+
+  }
+  #frascos{
+  	width: 50%;
+    opacity: 0;
+    transform: translateX(-50%);
+  	position: absolute;
+    animation-name: frascos;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+  }
+  #chica1{
+    position: relative;
+    width: 100%;
+    opacity: 0;
+    animation-name: chicalubs;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+  }
+
+/*=============== FANTASY ====================*/
+
+  #fantasy{
+  	position: absolute;
+    top:0;
+    left: 0%;
+    width: 100%;
+    opacity: 0;
+    animation-name: fondoFantasy;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-delay: 15s;
+  }
+  #prodFan{
+    position: absolute;
+    opacity: 0;
+    left: 50%;
+    top: 50%;
+    width: 80%;
+    transform: translate(-50%, -50%);
+    animation-name: productosFan;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-delay: 15s;
+  }
+  #letras2{
+    width: 300%;
+    font-family: MontserratBold; 
+    font-size: 20vw; color: white; letter-spacing: 5px;
+    position: absolute;
+    top: 40%;
+    opacity: 0;
+    transform: translateY(-50%);
+    animation-name: letrasB;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-delay: 15s;
+    mix-blend-mode: plus-lighter;
+  }
+
+  }
+
+  #cajita_ban{
+    background: transparent; height: 100vh; display: flex; align-items: center;
+  }
+
+
+/* ================================*/
+  @keyframes letrasA {
+    0%{ left: 110%; }
+
+    50%{ left: -200%; }
+
+    100%{  }
+  }
+  @keyframes frascos {
+    0%  { 
+          left: 60%; 
+    			top: 100%;
+    			opacity: 0.5; 
+        }
+
+    10% {
+          left: 60%;
+          top: 8%;
+          opacity: 1;
+        }       
+    40% { top: 8%; }    
+    45% {  opacity: 1; }
+
+    55% {
+          left: 60%;
+          top: 100%;
+          opacity: 0;
+         }
+  
+    100% {  }
+    }
+     
+  @keyframes chicalubs {
+    0%  {
+          left: 0%; 
+          top:  0%;
+          opacity: 0;
+        }
+    25% {
+          left: 0%; 
+          top:  0%;
+          opacity: 1;
+        }    
+
+    40% { opacity: 1; }
+    50% {
+          left: 0%; 
+          top:  0%;
+          opacity: 0;
+        }     
+    100% {}
+
+  }
+
+  /* ================================*/
+
+  @keyframes fondoFantasy {
+      0% { opacity: 0; }
+
+      5% { opacity: 1; }
+
+    65%  { opacity: 0; }    
+
+    85% { opacity:  0; }
+
+    /*95% { opacity: 0;
+             
+        }*/
+
+    100%{ z-index: -100;  }    
+  }
+  @keyframes productosFan {
+    0%{
+      opacity: 0;
+      left:50%;
+      top: 100%;
+    }
+    8%{
+      opacity: 1;
+      left:50%;
+      top: 60%;
+    }
+    50%{
+      left:50%;
+      top: 60%;
+    }
+    65%{
+      opacity: 0;
+      left:50%;
+      top: 100%;
+    }
+    85%{
+      opacity: 0;
+      left:50%;
+      top: 100%;
+      /*z-index: -100;*/
+    }
+    100%{
+      /*
+      opacity: 0;
+      left:50%;
+      top: 100%;*/
+      z-index: -100;
+    }
+  }
+  @keyframes letrasB {
+    0%{ left: 110%; 
+        opacity: 0;
+         filter: blur(150px);
+      }
+    15%{
+       opacity: 0.7;
+       filter: blur(0px);
+    }  
+    60%{ left: -250%;
+          opacity: 0.2;
+          filter: blur(10px);
+        }
+    90%{ filter: blur(50px); }    
+
+    95%{ opacity: 0;
+        }
+  }
+
+/* ====================   QUERYS  =======*/
+
+  @media screen and (max-width: 900px){
+    #cajita_ban{
+      height: auto;
+    }
+    #frascos{
+      width: 50%;
+    }
+    #letras1{
+      top: 25%;
+    }
+    #letras1{
+      width: 300%;
+      font-size: 30vw;
+    }
+    #letras2{
+      width: 300%;
+      font-size: 30vw;
+    }
+    @keyframes letrasA {
+      0%{ left: 110%; }
+      40%{ left: -250%; }
+      100%{  }
+    }
+    @keyframes letrasB {
+    0%{ left: 110%; 
+        opacity: 0;
+         filter: blur(150px);
+      }
+    15%{
+       opacity: 0.7;
+       filter: blur(0px);
+    }  
+    55%{ left: -350%;
+          opacity: 0.2;
+        }
+    70%{
+      filter: blur(10px);
+      }    
+    100%{ opacity: 0;
+        }
+  }
+     @keyframes frascos {
+    0%  { 
+          left: 70%; 
+          top: 100%;
+          opacity: 0.5; 
+        }
+
+    10% {
+          left: 70%;
+          top: 45%;
+          opacity: 1;
+        }       
+    40% { top: 45%; }    
+    45% {  opacity: 1; }
+
+    55% {
+          left: 70%;
+          top: 100%;
+          opacity: 0;
+         }
+  
+    100% {  }
+    }
+
+
+    #prodFan{
+      width: 100%;
+    }
+    @keyframes productosFan {
+    0%{
+      opacity: 0;
+      left:50%;
+      top: 100%;
+    }
+    8%{
+      opacity: 1;
+      left:50%;
+      top: 75%;
+    }
+    50%{
+      left:50%;
+      top: 75%;
+    }
+    65%{
+      opacity: 0;
+      left:50%;
+      top: 100%;
+    }
+    100%{
+      opacity: 0;
+      left:50%;
+      top: 100%;
+      z-index: -100;
+    }
+  }
+
+  }
+
